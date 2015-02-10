@@ -33,9 +33,10 @@ A user will add your app to the home screen by using the yetu Discover Store. To
 - can be used to provide dynamic information
 
 **User Management**
+
 yetu APIs use the OAuth 2.0 protocol for authentication and authorization. For more information about OAuth 2.0 protocol please refer to:
 
-http://tools.ietf.org/html/rfc6749
+[http://tools.ietf.org/html/rfc6749](http://tools.ietf.org/html/rfc6749)
 
 All applications follow a basic pattern when accessing a yetu API using OAuth 2.0. These are: 
 
