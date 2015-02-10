@@ -60,21 +60,28 @@ The appUrl is the link to your application and not visible for the user, but whe
 
 
 You may need the concrete styles to try things out:
+
 **Tile**
+
 * width: 200px
 * height: 200px
 * padding: 25px
+
 **Font**
+
 * font-family: source_sans_prolight (open source font provided by Adobe)
 * webkit-font-smoothing: antialiased
 * font-size: 20px
+
 **Background**
+
 * background-image should fit exactly in the 200px x 200px container, because it is aligned on left bottom.
+
 **Logo**
+
 * Logo should be not higher then 56px and width should be not more then 150px.
 * The logo should be white or black depending on the background color.
 * The logo should not use any 3D effects.
-
 
 The important things here are to define a background image and a logo image. SVG is the best format for that, but png and jpg are supported as well. Besides that, you need a manifest file, which defines the tile attributes mentioned above. Let´s take a look at a tile for twitter for example.
 
