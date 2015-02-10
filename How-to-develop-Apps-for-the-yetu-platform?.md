@@ -14,7 +14,7 @@ Although the household API can be used without being present on the home screen,
 * At-a-a-glance information - Dynamic tiles offer possibilities to push information to them, directly display it and by that increase the value of the tile and service behind it.
 * On the TV - Only services that show up on the home screen will also be configurable to appear and be accessible on the TV screen as well.
 
-**How to start?**
+## **How to start?**
 
 yetu is purely web based, so you can start building a web application, which will be loaded in a frame of yetu's home screen. This makes it easy for users to return to the home screen again. Your web app can use API's of any other web service and will be hosted by you.
 
