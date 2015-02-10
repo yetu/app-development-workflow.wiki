@@ -1,5 +1,3 @@
-Welcome to the app-development-workflow wiki!
-
 **The yetu Smart Home Platform**
 
 The yetu smart home platform consists of a home _gateway_ and a private _cloud_. The gateway is installed in the household and bridges different communication protocols between IOT devices to overcome interoperability issues. yetu then provides a household API to incorporate access to these things and data they produce, in smart home web applications and delivers these services across different screens. To capture one of the most used screens in the homes, the gateway also connects to the TV via HDMI.
