@@ -57,8 +57,43 @@ A basic tile can have
 
 The appUrl is the link to your application and not visible for the user, but when he clicks on the tile, your application is opening in a new tab or in the detail view of our homescreen.
 
-(info) If you do not use a logo and a text, then your label is shown instead of the logo as well as it is placed instead of the text. This appearance does not comply with the yetu design rules. So although it is functionally possible, we want you to not apply this configuration for your tile.
+```
+You may need the concrete styles to try things out:
+**Tile**
+* width: 200px
+* height: 200px
+* padding: 25px
+**Font**
+* font-family: source_sans_prolight (open source font provided by Adobe)
+* webkit-font-smoothing: antialiased
+* font-size: 20px
+**Background**
+* background-image should fit exactly in the 200px x 200px container, because it is aligned on left bottom.
+**Logo**
+* Logo should be not higher then 56px and width should be not more then 150px.
+* The logo should be white or black depending on the background color.
+* The logo should not use any 3D effects.
+```
 
+The important things here are to define a background image and a logo image. SVG is the best format for that, but png and jpg are supported as well. Besides that, you need a manifest file, which defines the tile attributes mentioned above. Let´s take a look at a tile for twitter for example.
+
+```
+{
+    "tileType": "app",
+    "label": "twitter",
+    "description": "That is the twitter application",
+    "category": [
+        "Networking"
+    ],
+    "url": "https://twitter.com",
+    "target": "_blank",
+    "logo": "http://apps.yetu.me/tiles/apps/twitter/logo.svg",
+    "backgroundColor": "#1aa4dc",
+    "backgroundImage": "http://apps.yetu.me/tiles/apps/twitter/background.svg",
+    "text": "@home - New smart home alliance between the major electronic device manufacturers.",
+    "size": 2
+}
+```
 
 ## **User Management**
 
