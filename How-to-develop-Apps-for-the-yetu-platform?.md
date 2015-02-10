@@ -27,7 +27,7 @@ A user will add your app to the home screen by using the yetu Discover Store. To
 For your application to become available in the Discover Store, some information needs to be provided by you (e.g. Logo, Description, Pictures,...). After that yetu will add it to the store. Again, we currently work together closely with interested application developers to add services to the store.
 
 ## **yetu Home Screen**
-yetu’s home screen pulls in different services and makes them available from one place. This place is completely configurable by every person individually, so only services that are relevant are added manually via the Discovery Store and can then be arranged in a preferred way. On the home screen there are different types of tiles, which link to or open applications.
+yetu’s home screen pulls in different services and makes them available from one place. This place is completely configurable by every person individually, so only services that are relevant are added manually via the Discovery Store and can then be arranged in a preferred way. On the home screen there are different types of tiles, which link to - or open applications.
 
 ### **Application Tiles**
 Tiles are placed in the grid of the homescreen dashboard. The following image shows the grid with some example tiles as well as self generated pins within it.
