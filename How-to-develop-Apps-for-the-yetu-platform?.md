@@ -1,6 +1,6 @@
 _Disclaimer: This is a working version and content is subject to change._
 
-# **The yetu Smart Home Platform**
+## **The yetu Smart Home Platform**
 
 The yetu smart home platform consists of a home _gateway_ and a private _cloud_. The gateway is installed in the household and bridges different communication protocols between IOT devices to overcome interoperability issues. yetu then provides a household API to incorporate access to these things and data they produce, in smart home web applications and delivers these services across different screens. To capture one of the most used screens in the homes, the gateway also connects to the TV via HDMI.
 
@@ -14,25 +14,23 @@ Although the household API can be used without being present on the home screen,
 * At-a-a-glance information - Dynamic tiles offer possibilities to push information to them, directly display it and by that increase the value of the tile and service behind it.
 * On the TV - Only services that show up on the home screen will also be configurable to appear and be accessible on the TV screen as well.
 
-## **How to start?**
+### **How to start?**
 
 yetu is purely web based, so you can start building a web application, which will be loaded in a frame of yetu's home screen. This makes it easy for users to return to the home screen again. Your web app can use API's of any other web service and will be hosted by you.
 
-A user will add your app to the home screen by using the yetu Discover Store. To be able to add your app to the Store, you need a Developer ID. yetu also currently curates applications and will work closely together with you before adding it.
+A user will add your app to the home screen by using the yetu Discover Store. To be able to add your app to the Store, you need a Developer ID. yetu also currently curates applications and will work closely together with you before adding it. If you are interested please [get in touch with us](mailto: dev-support@yetu.com), so we can provide a Developer ID and give you further guidance.
 
-[Request Developer ID now.](mailto: dev-support@yetu.com)
+### **yetu Discover Store**
 
-**yetu Discover Store**
+For your application to become available in the Discover Store, some information needs to be provided by you. After that yetu will add it to the store.
 
-For the application to become available in the Discover Store, some information needs to be provided by you. After that yetu will add it to the store.
-
-**yetu Home Screen**
+### **yetu Home Screen**
 - personalized experience
 
-**Active Tiles**
+### **Active Tiles**
 - can be used to provide dynamic information
 
-**User Management**
+### **User Management**
 
 yetu APIs use the OAuth 2.0 protocol for authentication and authorization. For more information about OAuth 2.0 protocol please refer to:
 
@@ -45,7 +43,7 @@ All applications follow a basic pattern when accessing a yetu API using OAuth 2.
 3. Send the access token to an API.
 
 
-**Notification Service**
+### **Notification Service**
 
 yetu Notification service is used for propagating information to clients or to devices(e.g. PC, TV, Mobile). There are many use cases for notification system, here are some of them
 
@@ -70,5 +68,5 @@ Notifications are delivered via "Inbox" and authorization currently is handled v
 } 
 ```
 
-**Houselhold API - Devices in the home**
-- get access to things in the home
+### **Houselhold API - Devices in the home**
+yetu's Household API will provide access to things in the home. It is currently undergoing extended changes and will be published here, when done.
