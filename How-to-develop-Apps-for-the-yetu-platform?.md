@@ -138,5 +138,3 @@ Notifications are delivered via "Inbox" and authorization currently is handled v
 
 ## **Houselhold API - Devices in the home**
 yetu's Household API will provide access to things in the home. It is currently undergoing extended changes and will be published here, when done.
-
-## Component Overview
