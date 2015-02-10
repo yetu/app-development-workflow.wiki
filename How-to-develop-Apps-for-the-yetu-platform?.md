@@ -8,7 +8,7 @@ yetu provides a _home screen_ as one common place for the user to access smart h
 
 ![](https://github.com/yetu/app-development-workflow/blob/master/images/screens.png)
 
-Although the household API can be used without being present on the home screen, it is highly recommended to use it for a couple of reasons:
+Although the household API can be used without an application being present on the home screen, it is highly recommended to use it for a couple of reasons:
 
 * Visibility - Being the one location that makes it easy for users to get to all of their smart home applications, a service presented right here will always be in sight and likely used more often. Besides that, opening the application is just one click away.
 * At-a-a-glance information - Dynamic tiles offer possibilities to push information to them, directly display it and by that increase the value of the tile and service behind it.
@@ -22,13 +22,24 @@ A user will add your app to the home screen by using the yetu Discover Store. To
 
 ### **yetu Discover Store**
 
+![Discovery Store](https://github.com/yetu/app-development-workflow/blob/master/images/appstore.png)
+
 For your application to become available in the Discover Store, some information needs to be provided by you. After that yetu will add it to the store.
 
 ### **yetu Home Screen**
 - personalized experience
 
-### **Active Tiles**
-- can be used to provide dynamic information
+### **Application Tiles**
+For the yetu home screen an app developer has the opportunity to add a tile, which links to or open his app on the home screen. This tile is place in the grid of the homescreen dashboard. The following image shows the grid with some example tiles as well as self generated pins within it.
+
+
+
+
+
+
+
+and on the right side an app opened in homescreen is shown. 
+This page describes a step by step guide, how an app developer can provide apps to yetu, so that they are displayed on the homescreen.
 
 ### **User Management**
 
