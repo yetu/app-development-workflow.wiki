@@ -33,7 +33,16 @@ A user will add your app to the home screen by using the yetu Discover Store. To
 - can be used to provide dynamic information
 
 **User Management**
-- needed to operate on platform
+yetu APIs use the OAuth 2.0 protocol for authentication and authorization. For more information about OAuth 2.0 protocol please refer to:
+
+http://tools.ietf.org/html/rfc6749
+
+All applications follow a basic pattern when accessing a yetu API using OAuth 2.0. These are: 
+
+1. Obtain OAuth 2.0 credentials (currently there is no developer-console, please contact to : dev-support@yetu.com)
+2. Obtain an access token from the yetu Oauth2 Provider/Authorization Server.
+3. Send the access token to an API.
+
 
 **Notification Inbox**
 - push values from app to tile
