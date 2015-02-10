@@ -20,11 +20,11 @@ yetu is purely web based, so you can start building a web application, which wil
 
 A user will add your app to the home screen by using the yetu Discover Store. To be able to add your app to the Store, you need a Developer ID. yetu also currently curates applications and will work closely together with you before adding it.
 
-[Request Developer ID now.](mailto: engin.yoyen@yetu.com)
+[Request Developer ID now.](mailto: dev-support@yetu.com)
 
 **yetu Discover Store**
 
-- provide data/ infos for tile
+For the application to become available in the Discover Store, some information needs to be provided by you. After that yetu will add it to the store.
 
 **yetu Home Screen**
 - personalized experience
