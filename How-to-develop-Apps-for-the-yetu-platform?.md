@@ -4,7 +4,7 @@ The yetu smart home platform consists of a home _gateway_ and a private _cloud_.
 
 yetu provides a _home screen_ as one common place for the user to access smart home applications.
 
-![](http://yetu.com/wp-content/uploads/2014/06/yetu_screens_.png)
+![](https://github.com/yetu/app-development-workflow/blob/master/images/screens.png)
 
 Although the household API can be used without being present on the home screen, it is highly recommended to use it for a couple of reasons:
 
