@@ -30,7 +30,7 @@ For your application to become available in the Discover Store, some information
 yetu’s home screen pulls in different services and makes them available from one place. This place is completely configurable by every person individually, so only services that are relevant are added manually via the Discovery Store and can then be arranged in a preferred way. On the home screen there are different types of tiles, which link to or open applications.
 
 ### **Application Tiles**
-For the yetu home screen an app developer has the opportunity to add a tile, which links to or open his app on the home screen. This tile is place in the grid of the homescreen dashboard. The following image shows the grid with some example tiles as well as self generated pins within it.
+Tiles are placed in the grid of the homescreen dashboard. The following image shows the grid with some example tiles as well as self generated pins within it.
 
 
 
@@ -40,7 +40,28 @@ For the yetu home screen an app developer has the opportunity to add a tile, whi
 
 Opened application in home screen.
  
-This page describes a step by step guide, how an app developer can provide apps to yetu, so that they are displayed on the homescreen.
+There are different tile types that can be provided when added to the home screen. Basic ones, which are static, tiles with dynamic values, form tiles and tiles with control elements.
+
+![heating tile](https://github.com/yetu/app-development-workflow/blob/master/images/tile_nest.png)
+Example for a tile with controls, to change the heating.
+
+A basic tile can have
+a label,
+an appUrl,
+a background image,
+a background color,
+a text, and
+a logo.
+a controlsType, which have to be simpleText.
+Logo, background color and text are optional.
+
+The appUrl is the link to your application and not visible for the user, but when he clicks on the tile, your application is opening in a new tab or in the detail view of our homescreen.
+
+The previous images shows an example tile, which uses all this information: a simple Twitter app. 
+The first image shows how the tile is placed, when the user enters the homescreen. If he or she hovers over the tile, the shortened text is shown completely. Nevertheless it should not be to long and fit in the 200px x 200px tile size with a padding of 25px for all sides.
+(Please note that in this example the text is hard-coded and static!)
+(info) If you do not use a logo and a text, then your label is shown instead of the logo as well as it is placed instead of the text. This appearance does not comply with the yetu design rules. So although it is functionally possible, we want you to not apply this configuration for your tile.
+
 
 ## **User Management**
 
@@ -82,3 +103,5 @@ Notifications are delivered via "Inbox" and authorization currently is handled v
 
 ## **Houselhold API - Devices in the home**
 yetu's Household API will provide access to things in the home. It is currently undergoing extended changes and will be published here, when done.
+
+## Component Overview
