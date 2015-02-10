@@ -44,7 +44,27 @@ All applications follow a basic pattern when accessing a yetu API using OAuth 2.
 
 
 **Notification Inbox**
-- push values from app to tile
+
+yetu Notification service is used for propagating information to clients or to devices(PC, TV, Mobile). There are many use cases for notification system, here are some of them
+
+* Displaying events from devices(detection of flood, smoke)
+* Displaying value on a tile (displaying energy consumption across screens)
+* Communicating with different screens (Sending video from PC to TV)
+
+Each user and device establishes a connection to what is called "Outbox" and receives notifications over this persistent connection.
+
+Notifications are delivered via "Inbox" and authorization currently is handled via OAuth2.0 protocol. The payload is a JSON-defined property list, here is an example:
+
+{
+    "token": "ACCESS_TOKEN",
+    "payload": {
+        "event": "value",
+        "data": {
+            "value": 6767
+        },
+        "timeToLive": 10000
+    }
+} 
 
 **Houselhold API - Devices in the home**
 - get access to things in the home
