@@ -105,6 +105,8 @@ The important things here are to define a background image and a logo image. SVG
 
 ## **User Management**
 
+In order to operate on the yetu platform (e.g. to use the Notification Service or get access to the devices in the home), you will need to access user data first.
+
 yetu APIs use the OAuth 2.0 protocol for authentication and authorization. For more information about OAuth 2.0 protocol please refer to:
 
 [http://tools.ietf.org/html/rfc6749](http://tools.ietf.org/html/rfc6749)
