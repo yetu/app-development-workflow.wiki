@@ -19,6 +19,9 @@ After that you can simply build a web application, that also uses APIs of other 
 
 - provide data/ infos for tile
 
+**yetu Home Screen**
+- personalized experience
+
 **Active Tiles**
 - can be used to provide dynamic information
 
