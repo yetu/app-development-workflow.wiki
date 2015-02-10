@@ -16,8 +16,11 @@ Although the household API can be used without being present on the home screen,
 
 **How to start?**
 
-First, you will need a _Developer ID_, which you can request here:
-After that you can simply build a web application, that also uses APIs of other services. The application is hosted by you. To be able to add your app to a personalized home screen, a user will use the yetu Discover Store.
+yetu is purely web based, so you can start building a web application, which will be loaded in a frame of yetu's home screen. This makes it easy for users to return to the home screen again. Your web app can use API's of any other web service and will be hosted by you.
+
+A user will add your app to the home screen by using the yetu Discover Store. To be able to add your app to the Store, you need a Developer ID. yetu also currently curates applications and will work closely together with you before adding it.
+
+[Request Developer ID now.](mailto: engin.yoyen@yetu.com)
 
 **yetu Discover Store**
 
@@ -37,4 +40,3 @@ After that you can simply build a web application, that also uses APIs of other 
 
 **Houselhold API - Devices in the home**
 - get access to things in the home
-
