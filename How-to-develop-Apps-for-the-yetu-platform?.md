@@ -43,6 +43,7 @@ Opened application in home screen.
 There are different tile types that can be provided when added to the home screen. Basic ones, which are static, tiles with dynamic values, form tiles and tiles with control elements.
 
 ![heating tile](https://github.com/yetu/app-development-workflow/blob/master/images/tile_nest.png)
+
 Example for a tile with controls, to change the heating.
 
 A basic tile can have
@@ -57,7 +58,7 @@ A basic tile can have
 
 The appUrl is the link to your application and not visible for the user, but when he clicks on the tile, your application is opening in a new tab or in the detail view of our homescreen.
 
-```
+
 You may need the concrete styles to try things out:
 **Tile**
 * width: 200px
@@ -73,7 +74,7 @@ You may need the concrete styles to try things out:
 * Logo should be not higher then 56px and width should be not more then 150px.
 * The logo should be white or black depending on the background color.
 * The logo should not use any 3D effects.
-```
+
 
 The important things here are to define a background image and a logo image. SVG is the best format for that, but png and jpg are supported as well. Besides that, you need a manifest file, which defines the tile attributes mentioned above. Let´s take a look at a tile for twitter for example.
 
