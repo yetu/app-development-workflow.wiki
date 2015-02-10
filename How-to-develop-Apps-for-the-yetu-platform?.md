@@ -46,20 +46,17 @@ There are different tile types that can be provided when added to the home scree
 Example for a tile with controls, to change the heating.
 
 A basic tile can have
-a label,
-an appUrl,
-a background image,
-a background color,
-a text, and
-a logo.
-a controlsType, which have to be simpleText.
-Logo, background color and text are optional.
+* a label,
+* an appUrl,
+* a background image,
+* a background color,
+* a text, and
+* a logo.
+* a controlsType, which have to be simpleText.
+* Logo, background color and text are optional.
 
 The appUrl is the link to your application and not visible for the user, but when he clicks on the tile, your application is opening in a new tab or in the detail view of our homescreen.
 
-The previous images shows an example tile, which uses all this information: a simple Twitter app. 
-The first image shows how the tile is placed, when the user enters the homescreen. If he or she hovers over the tile, the shortened text is shown completely. Nevertheless it should not be to long and fit in the 200px x 200px tile size with a padding of 25px for all sides.
-(Please note that in this example the text is hard-coded and static!)
 (info) If you do not use a logo and a text, then your label is shown instead of the logo as well as it is placed instead of the text. This appearance does not comply with the yetu design rules. So although it is functionally possible, we want you to not apply this configuration for your tile.
 
 
