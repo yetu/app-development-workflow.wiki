@@ -32,19 +32,13 @@ yetu’s home screen pulls in different services and makes them available from o
 ### **Application Tiles**
 Tiles are placed in the grid of the homescreen dashboard. The following image shows the grid with some example tiles as well as self generated pins within it.
 
+![](https://github.com/yetu/app-development-workflow/blob/master/images/screens.png)
 
-
-
-
-
-
-Opened application in home screen.
- 
 There are different tile types that can be provided when added to the home screen. Basic ones, which are static, tiles with dynamic values, form tiles and tiles with control elements.
 
 ![heating tile](https://github.com/yetu/app-development-workflow/blob/master/images/tile_nest.png)
 
-Example for a tile with controls, to change the heating.
+_Example for a tile with controls, to change the heating._
 
 A basic tile can have
 * a label,
@@ -57,7 +51,6 @@ A basic tile can have
 * Logo, background color and text are optional.
 
 The appUrl is the link to your application and not visible for the user, but when he clicks on the tile, your application is opening in a new tab or in the detail view of our homescreen.
-
 
 You may need the concrete styles to try things out:
 
@@ -83,7 +76,7 @@ You may need the concrete styles to try things out:
 * The logo should be white or black depending on the background color.
 * The logo should not use any 3D effects.
 
-The important things here are to define a background image and a logo image. SVG is the best format for that, but png and jpg are supported as well. Besides that, you need a manifest file, which defines the tile attributes mentioned above. Let´s take a look at a tile for twitter for example.
+The important things here are to define a background image and a logo image. SVG is the best format for that, but png and jpg are supported as well. Besides that, you need a manifest file, which defines the tile attributes mentioned above. Let´s take a look at a tile for a twitter service.
 
 ```
 {
