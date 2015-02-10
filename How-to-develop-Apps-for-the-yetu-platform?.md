@@ -43,7 +43,7 @@ All applications follow a basic pattern when accessing a yetu API using OAuth 2.
 3. Send the access token to an API.
 
 
-**Notification Inbox**
+**Notification Service**
 
 yetu Notification service is used for propagating information to clients or to devices(PC, TV, Mobile). There are many use cases for notification system, here are some of them
 
