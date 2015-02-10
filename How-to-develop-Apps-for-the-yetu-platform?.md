@@ -55,6 +55,7 @@ Each user and device establishes a connection to what is called "Outbox" and rec
 
 Notifications are delivered via "Inbox" and authorization currently is handled via OAuth2.0 protocol. The payload is a JSON-defined property list, here is an example:
 
+```
 {
     "token": "ACCESS_TOKEN",
     "payload": {
@@ -65,6 +66,7 @@ Notifications are delivered via "Inbox" and authorization currently is handled v
         "timeToLive": 10000
     }
 } 
+```
 
 **Houselhold API - Devices in the home**
 - get access to things in the home
