@@ -136,5 +136,17 @@ Notifications are delivered via "Inbox" and authorization currently is handled v
 } 
 ```
 
-## **Houselhold API - Devices in the home**
-yetu's Household API will provide access to things in the home. It is currently undergoing extended changes and will be published here, when done.
+## **Household API - Devices in the home**
+yetu's Household API will provide access to things in the home. It is currently undergoing extended changes and will be published here, when done. It will allow app developer to do the following:
+
+* Get a list of all devices filtered by:
+> * Device type
+> * Device location (zone)
+* Get a list of the properties and actions supported by a device or device type
+* Read a device's properties
+> * Static properties such as name, device type, manufacturer, etc.
+> * Dynamic properties such as sensor data or device state
+* Send an action to be performed by a device
+* List, create, update and remove rules
+* List the zones defined by the user
+* Get information about the gateway itself, such as if it is online or offline
