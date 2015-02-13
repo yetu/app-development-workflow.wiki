@@ -16,7 +16,7 @@ Although the household API can be used without an application being present on t
 
 ## **How to start?**
 
-yetu is purely web based, so you can start building a web application, which will be loaded in a frame of yetu's home screen. This makes it easy for users to return to the home screen again. Your web app can use API's of any other web service and will be hosted by you.
+yetu is purely web based, so you can start building a web application, which will be loaded in a iFrame of yetu's home screen. This makes it easy for users to return to the home screen again. Your web app can use API's of any other web service and will be hosted by you.
 
 A user will add your app to the home screen by using the yetu Discover Store. To be able to add your app to the Store, you need a Developer ID. yetu also currently curates applications and will work closely together with you before adding it. If you are interested please [get in touch with us](mailto: dev-support@yetu.com), so we can provide a Developer ID and give you further guidance.
 
