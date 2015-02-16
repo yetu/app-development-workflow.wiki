@@ -33,7 +33,7 @@ The logo should be white or black depending on the background color.
 The logo should not use any 3D effects.
 
 ###Rules for the label
-Please be aware, that the label should fit in 160px with the given font size (see [here](https://github.com/yetu/app-development-workflow/wiki/Tiles-configuration#the-visual-values-for-the-tiles)).
+Please be aware, that the label should fit in one line with the width of 160px with the given font size (see [here](https://github.com/yetu/app-development-workflow/wiki/Tiles-configuration#the-visual-values-for-the-tiles)).
 
 ##color
 
