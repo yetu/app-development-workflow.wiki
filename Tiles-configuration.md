@@ -16,7 +16,7 @@ Here are some formating values, which are defined by us. If you think, you reall
   * webkit-font-smoothing: antialiased
   * font-size: 20px
 
-#Fields
+#Fields in the manifest.json to define the tile
 
 The following sections describe the different fields you can set in a manifest. 
 
@@ -39,17 +39,19 @@ Please be aware, that the label should fit in one line with the width of 160px w
 Please define a backgroundColor for your tile. Please use hexadecimal format for that. 
 Example: `"backgroundColor":"#784FA3"` 
 
+##backgroundImage
+Define in this field the url to your background image.
+The background image should be not bigger than 200px X 200px. Be aware, that it is placed on bottom left corner of the tile. 
+
 ##text
 The text is placed and the bottom of the tile and is two lines. You can define more than this two lines, then the text is faded out and on hovering the user see the full text. Be aware that the text should fit with given font size (see [here](https://github.com/yetu/app-development-workflow/wiki/Tiles-configuration#the-visual-values-for-the-tiles)) in a 160px x 160px square .
+
+If you do not use a logo and a text or a value (see sections [controls](https://github.com/yetu/app-development-workflow/wiki/Tiles-configuration#controls) or [source](https://github.com/yetu/app-development-workflow/wiki/Tiles-configuration#source)) , then your label is shown instead of the logo as well as it is placed instead of the text. This appearance does not comply with the yetu design rules. So although it is functionally possible, we want you to not apply this configuration for your tile.
 
 ##color
 You can as well define the color for text and title. When you do not define this field, the default color is white. Please use only white and black as text color. 
 
 `"color":"white|black"`
-
-##backgroundImage
-Define in this field the url to your background image.
-The background image should be not bigger than 200px X 200px. Be aware, that it is place on bottom left corner of the tile. 
 
 ##description
 The description of your tile is not visible for the user, but it is used as search content, when the user searches for tiles on the homescreen.
@@ -61,6 +63,9 @@ The category could be one category or an Array of categories.
 Example: `"category": ["Services", "Video"]`
 
 These categories are as well search values for your tile on the homescreen.
+
+##url
+The url of the website, which should be opened, when the user clicks on the tile. 
 
 ##target
 This field defines, if your application is opened externally in a new tab or as an iFrame with in the homescreen, when the user clicks on the tile.
@@ -98,7 +103,7 @@ This data is then shown in the tile. If there is an array, the first value is sh
 }
 ```
 
-If the tileType is `feed`, this url is the url, which provides a rssFeed. //SHOULD WE ADD THIS? DO WE WANT TO HAVE STATIC FEEDS
+If the tileType is `feed`, this url is the url, which provides a rssFeed. //SHOULD WE ADD THIS? DO WE WANT TO HAVE STATIC FEEDS? IF YES, THIS HAVE TO BE EXPLAINED MORE DEEPLY.
 
 ##controls
 
