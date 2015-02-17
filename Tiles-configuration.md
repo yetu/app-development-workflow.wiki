@@ -22,7 +22,7 @@ The following sections describe the different fields you can set in a manifest.
 
 ##tileType (obligatory)
 We need this tile type to differ between feeds, pins and apps. As you as app developer only provide apps, 
-you should add here always `app`.
+you should add here always `app`. 
 
 ##label or logo (one is obligatory)
 The label or the logo is placed on the left top corner of your tile. For the label please write plain text and for the logo add a url to the image.
@@ -35,13 +35,17 @@ The logo should not use any 3D effects.
 ###Rules for the label
 Please be aware, that the label should fit in one line with the width of 160px with the given font size (see [here](https://github.com/yetu/app-development-workflow/wiki/Tiles-configuration#the-visual-values-for-the-tiles)).
 
-##color
-
-##text
-
 ##backgroundColor (obligatory)
 Please define a backgroundColor for your tile. Please use hexadecimal format for that. 
 Example: `"backgroundColor":"#784FA3"` 
+
+##text
+The text is placed and the bottom of the tile and is two lines. You can define more than this two lines, then the text is faded out and on hovering the user see the full text. Be aware that the text should fit with given font size (see [here](https://github.com/yetu/app-development-workflow/wiki/Tiles-configuration#the-visual-values-for-the-tiles)) in a 160px x 160px square .
+
+##color
+You can as well define the color for text and title. When you do not define this field, the default color is white. Please use only white and black as text color. 
+
+`"color":"white|black"`
 
 ##backgroundImage
 Define in this field the url to your background image.
@@ -63,8 +67,6 @@ This field defines, if your application is opened externally in a new tab or as 
 * add `"target":"_blank"` for external loading
 * do not put the field or leave it empty for loading in iFrame
 
-
-
 ##controlsType (obligatory)
 This type define which type of controls you are using on your tile and could be:
 * `simpleText` there is no control there. You only have static content on your tile.
@@ -76,5 +78,53 @@ This type define which type of controls you are using on your tile and could be:
 Currently this updating mechanism is implemented as a sequential pull request, but this will change in future. (NOTE: SHOULD WE ADD HERE POSSIBILITY OF OUR MESSAGE QUE?)
 
 ##source
-##control
-##form
+The source is used to define a specific url, which allows the tile to render the data which will be returned.
+
+If the tileType is `app` and the controlsType is `updateValDeprecated`, the url should provide data in the following format:
+
+``
+{
+  "value": Number|Array of Numbers //value which is shown
+  "unit": "" //any kind of unit, which should be displayed
+}
+``
+
+This data is then shown in the tile. If there is an array, the first value is shown. If you add a visualization of the data, you see a graph showing the values you provide in the array. The color determines the color, which fills out the space under the line in the graph.
+
+``
+"visualization": {
+   "type": "graph",
+   "color": "#492C6D"
+}
+``
+
+If the tileType is `feed`, this url is the url, which provides a rssFeed. //SHOULD WE ADD THIS? DO WE WANT TO HAVE STATIC FEEDS
+
+##controls
+
+Controls could be in the one hand the two buttons, which decrease or increase values. On the other hand there could 
+###
+//TODO: add, when Websocket is defined
+``
+
+###form
+The form defines some input values, which trigger
+
+``
+"controls": {
+        "form": {
+            "action": "http://reiseauskunft.bahn.de/bin/query.exe/dn",
+            "fields": [
+                {
+                    "name": "S",
+                    "label": "From",
+                    "locationMarker": "true"
+                },
+                {
+                    "name": "Z",
+                    "label": "To"
+                }
+            ]
+        }
+    }
+``
