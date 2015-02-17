@@ -107,10 +107,10 @@ If the tileType is `feed`, this url is the url, which provides a rssFeed. //SHOU
 
 ##controls
 
-Controls could be in the one hand the two buttons, which decrease or increase values or only a value which is sequentially updated. On the other hand there could be form, which contains input fields.
+Controls could be in the one hand only a value which is sequentially updated and optionally the two buttons, which decrease or increase these value. On the other hand there could be a form, which contains input fields.
 
 ###action, buttons, sequentialUpdate
-//TODO: Define, when we have active tiles ready
+//TODO: Define, when we have active tiles ready?
     
 ```
     "controls": {  
