@@ -82,21 +82,21 @@ The source is used to define a specific url, which allows the tile to render the
 
 If the tileType is `app` and the controlsType is `updateValDeprecated`, the url should provide data in the following format:
 
-``
-{
-  "value": Number|Array of Numbers //value which is shown
-  "unit": "" //any kind of unit, which should be displayed
-}
-``
+```
+  {
+    "value": Number|Array of Numbers //value which is shown
+    "unit": "" //any kind of unit, which should be displayed
+  }
+```
 
 This data is then shown in the tile. If there is an array, the first value is shown. If you add a visualization of the data, you see a graph showing the values you provide in the array. The color determines the color, which fills out the space under the line in the graph.
 
-``
+```
 "visualization": {
    "type": "graph",
    "color": "#492C6D"
 }
-``
+```
 
 If the tileType is `feed`, this url is the url, which provides a rssFeed. //SHOULD WE ADD THIS? DO WE WANT TO HAVE STATIC FEEDS
 
@@ -106,11 +106,12 @@ Controls could be in the one hand the two buttons, which decrease or increase va
 
 ###action, buttons, sequentialUpdate
 //TODO: Define, when we have active tiles ready
-``
-    "controls": {
-        "action": "http://apps.yetu.me:3003/proxy",
-        "buttons": [
-            {
+    
+```
+    "controls": {  
+        "action": "http://apps.yetu.me:3003/proxy",  
+        "buttons": [  
+            {  
                 "name":"up",
                 "type": "POST",
                 "action": "1"
@@ -127,7 +128,7 @@ Controls could be in the one hand the two buttons, which decrease or increase va
             }
         }
     }
-``
+```
 The hover state of the tile defined with the controls fiels above will look like this.
 ![heating tile](https://github.com/yetu/app-development-workflow/blob/master/images/tile_nest.png)
 
@@ -135,7 +136,8 @@ The hover state of the tile defined with the controls fiels above will look like
 The form defines some input values. When the user submit these values, they are added as parameters to the url and this url is opened as a webpage in the iFrame on the homescreen. The url is defined in the action field of the form object.
 
 The following json is an example for Deutsche Bahn.
-``
+
+```
 "controlsType": "form",
 "controls": {
         "form": {
@@ -153,12 +155,14 @@ The following json is an example for Deutsche Bahn.
             ]
         }
     }
-``
+```
 
 It will result in the following tile:
 
 Normal
+
 ![form tile](https://github.com/yetu/app-development-workflow/blob/master/images/form_example.png)
 
 Writing in the fields
+
 ![form tile hover](https://github.com/yetu/app-development-workflow/blob/master/images/form_example_hover.png)
