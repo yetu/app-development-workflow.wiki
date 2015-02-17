@@ -161,7 +161,7 @@ It will result in the following tile:
 
 Normal
 
-![form tile](https://github.com/yetu/app-development-workflow/blob/master/images/form_example.png)
+![form tile](https://github.com/yetu/app-development-workflow/blob/master/images/form%20example.png)
 
 Writing in the fields
 
