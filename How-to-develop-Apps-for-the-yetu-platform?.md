@@ -33,6 +33,7 @@ yetu’s home screen pulls in different services and makes them available from o
 Tiles are placed in the grid of the homescreen dashboard. The following image shows the grid with some example tiles as well as self generated pins within it.
 
 ![](https://github.com/yetu/app-development-workflow/blob/master/images/screens.png)
+![](https://github.com/yetu/app-development-workflow/blob/master/images/yetu_TV.jpg)
 
 There are different tile types that can be provided when added to the home screen. Basic ones, which are static, tiles with dynamic values, form tiles and tiles with control elements.
 
